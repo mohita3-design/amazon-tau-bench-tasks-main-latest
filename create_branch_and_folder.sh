@@ -1,10 +1,10 @@
 # Change this information
-TRAINER_NAME="rubal.shakya"
-DB_NAME="enterprise_wiki"
-INTERFACE_NUM="3"
+TRAINER_NAME="mohit.a3"
+DB_NAME="hr_talent_management"
+INTERFACE_NUM="2"
 COMPLEXITY_LEVEL="medium"
-POD_NAME="snehal_pod"
-WEEK="week_4"
+POD_NAME="sarmad_t_pod"
+WEEK="hr_talent_week_13"
 
 # --- Get the current UNIX timestamp ---
 # This command gets the number of seconds since the Unix epoch
